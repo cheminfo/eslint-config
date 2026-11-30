@@ -1,5 +1,12 @@
 # Changelog
 
+## [19.6.0](https://github.com/cheminfo/eslint-config/compare/v19.5.1...v19.6.0) (2026-11-30)
+
+
+### Features
+
+* **unicorn:** update plugin to v80 ([#141](https://github.com/cheminfo/eslint-config/issues/141)) ([32facd7](https://github.com/cheminfo/eslint-config/commit/32facd77580fdc6a1e38742a9c55e418d08a6fb1))
+
 ## [19.5.1](https://github.com/cheminfo/eslint-config/compare/v19.5.0...v19.5.1) (2026-11-09)
 
 
