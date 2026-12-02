@@ -1,5 +1,17 @@
 # Changelog
 
+## [19.7.0](https://github.com/cheminfo/eslint-config/compare/v19.6.0...v19.7.0) (2026-12-02)
+
+
+### Features
+
+* **unicorn:** really update to v80 ([#143](https://github.com/cheminfo/eslint-config/issues/143)) ([d9d7ddd](https://github.com/cheminfo/eslint-config/commit/d9d7dddba9897e2ab73092dc1192c44d70d90697))
+
+
+### Bug Fixes
+
+* **import:** setup import-x node resolver ([#145](https://github.com/cheminfo/eslint-config/issues/145)) ([d49f680](https://github.com/cheminfo/eslint-config/commit/d49f680c5d533788a468cdf0089e49920177891d))
+
 ## [19.6.0](https://github.com/cheminfo/eslint-config/compare/v19.5.1...v19.6.0) (2026-11-30)
 
 
