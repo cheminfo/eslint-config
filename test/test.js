@@ -28,6 +28,9 @@ test('not ok file', async () => {
   assert.deepStrictEqual(errors, [
     'import/no-absolute-path',
     'import/no-unassigned-import',
+    'import/no-unresolved',
+    'import/no-unresolved',
+    'import/no-unresolved',
     'import/order',
     'no-console',
     'no-redeclare',

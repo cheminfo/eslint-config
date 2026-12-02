@@ -4,7 +4,11 @@ import { fileURLToPath } from 'node:url';
 // Wrong import name order and missing node: protocol.
 import { join, dirname } from 'path';
 
+import notExistPackage from 'not-exist';
+
 import '/absolute/path';
+
+import notExistLocal from './not_exist.js';
 
 console.log('abc');
 
