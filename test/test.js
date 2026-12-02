@@ -26,6 +26,7 @@ test('not ok file', async () => {
     .toSorted((a, b) => a.localeCompare(b));
 
   assert.deepStrictEqual(errors, [
+    'import/extensions',
     'import/no-absolute-path',
     'import/no-unassigned-import',
     'import/no-unresolved',
