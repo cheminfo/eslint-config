@@ -1,5 +1,5 @@
 import { defineConfig } from 'eslint/config';
-import { importX } from 'eslint-plugin-import-x';
+import { createNodeResolver, importX } from 'eslint-plugin-import-x';
 import globals from 'globals';
 
 const config = defineConfig(
@@ -11,6 +11,15 @@ const config = defineConfig(
 
     linterOptions: {
       reportUnusedDisableDirectives: true,
+    },
+
+    settings: {
+      'import-x/extensions': ['.js', '.jsx', '.mjs', '.cjs'],
+      'import-x/resolver-next': [
+        createNodeResolver({
+          conditionNames: ['import', 'require', 'node', 'default'],
+        }),
+      ],
     },
 
     languageOptions: {
@@ -277,8 +286,7 @@ const config = defineConfig(
       // 'import/no-relative-parent-imports': 'off',
       // 'import/no-restricted-paths': 'off',
       'import/no-self-import': 'error',
-      // Resolver doesn't support all recent node features.
-      // 'import/no-unresolved': 'off',
+      'import/no-unresolved': 'error',
       'import/no-useless-path-segments': 'error',
       'import/no-webpack-loader-syntax': 'error',
 
