@@ -297,8 +297,16 @@ const config = defineConfig(
       // 'import/dynamic-import-chunkname': 'off',
       // We never do that.
       // 'import/exports-last': 'off',
-      // We handle this in TypeScript and resolver doesn't support all recent node features.
-      // 'import/extensions': 'off',
+      'import/extensions': [
+        'error',
+        'always',
+        {
+          ignorePackages: true,
+          checkSelfReference: true,
+          checkTypeImports: true,
+          fix: true,
+        },
+      ],
       'import/first': 'error',
       // We never do that.
       // 'import/group-exports': 'off',
